@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="STUDENT MARKSHEET"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:gravity="center"
+        android:padding="15dp"/>
+
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:stretchColumns="*"
+        android:padding="5dp">
+
+        <!-- Heading Row -->
+        <TableRow
+            android:background="#2196F3">
+
+            <TextView
+                android:text="Subject"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:padding="12dp"/>
+
+            <TextView
+                android:text="Marks"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:padding="12dp"/>
+
+        </TableRow>
+
+        <!-- Row 1 -->
+        <TableRow>
+
+            <TextView
+                android:text="Java"
+                android:padding="12dp"
+                android:textColor="#000000"/>
+
+            <TextView
+                android:text="85"
+                android:padding="12dp"
+                android:textColor="#000000"/>
+
+        </TableRow>
+
+        <!-- Row 2 -->
+        <TableRow>
+
+            <TextView
+                android:text="Python"
+                android:padding="12dp"
+                android:textColor="#000000"/>
+
+            <TextView
+                android:text="90"
+                android:padding="12dp"
+                android:textColor="#000000"/>
+
+        </TableRow>
+
+        <!-- Row 3 -->
+        <TableRow>
+
+            <TextView
+                android:text="PHP"
+                android:padding="12dp"
+                android:textColor="#000000"/>
+
+            <TextView
+                android:text="80"
+                android:padding="12dp"
+                android:textColor="#000000"/>
+
+        </TableRow>
+
+        <!-- Row 4 -->
+        <TableRow>
+
+            <TextView
+                android:text="Android"
+                android:padding="12dp"
+                android:textColor="#000000"/>
+
+            <TextView
+                android:text="95"
+                android:padding="12dp"
+                android:textColor="#000000"/>
+
+        </TableRow>
+
+    </TableLayout>
+
+</LinearLayout>
